@@ -1,0 +1,31 @@
+community:
+  - name: chapter-kansascity
+    platform: slack
+    url: https://owasp.slack.com/archives/C2NMATW3H
+leaders:
+  - name: Joshua Williams
+    email: j.williams@owasp.org
+    github: mrjoshw
+  - name: Mat Caughron
+    email: mat.caughron@owasp.org
+  - name: Joe Nicastro
+    email: joe.nicastro@owasp.org
+    github: joeapiiro
+location:
+  country: United States
+  country_code: US
+  region: Missouri
+  city: Kansas City
+  latitude: 39.100105
+  longitude: -94.5781416
+meetup_group: OWASP-Kansas-City
+name: OWASP Kansas City
+repositories:
+  - name: www-chapter-kansas-city
+    url: https://github.com/OWASP/www-chapter-kansas-city
+    description: OWASP Foundation Web Repository
+tags:
+  - web-application-security
+  - kansas-city
+  - missouri
+website: https://owasp.org/www-chapter-kansas-city
